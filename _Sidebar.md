@@ -1,5 +1,5 @@
-Header
+[Home](home)
 
-Body
+[Instalaciones](Instalaciones)
 
-Footer
+[Contactanos](Contactenos)
