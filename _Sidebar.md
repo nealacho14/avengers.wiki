@@ -2,4 +2,4 @@ Header
 
 Body
 
-Foote
+Footer
