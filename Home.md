@@ -4,4 +4,4 @@ Ir a [Instalaciones](Instalaciones)
 
 
 
-Para mas informacion [Contactanos](Contacto)
+Para mas informacion [Contactanos](Contactenos)
