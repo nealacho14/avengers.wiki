@@ -1,3 +1,3 @@
 # Welcome to the avengers wiki!
 
-Ir a instalaciones 
+Ir a [Instalaciones](Instalaciones)
